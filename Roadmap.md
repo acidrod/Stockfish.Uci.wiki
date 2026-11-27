@@ -17,7 +17,7 @@ Stockfish.Uci aims to provide a strongly typed, asynchronous and reliable .NET A
 
 ## 🔵 Next
 
-- Expand the documentation wiki with API reference, usage guides, practical examples and troubleshooting.
+- Maintain and extend the [documentation wiki](https://github.com/acidrod/Stockfish.Uci/wiki) as new capabilities are released. The initial architecture, API reference, usage guides and illustrated examples are available.
 - **0.2.0 — .NET compatibility:** validate consumption by applications targeting .NET 10 and .NET 11 while retaining a single `net10.0` library target.
 
 ## 🟡 Planned milestones
