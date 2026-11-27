@@ -36,3 +36,11 @@ Install Stockfish separately, then follow the [Getting started](https://github.c
 [Source code](https://github.com/acidrod/Stockfish.Uci) · [Contributing](https://github.com/acidrod/Stockfish.Uci/blob/main/CONTRIBUTING.md) · [Issues](https://github.com/acidrod/Stockfish.Uci/issues) · [Security policy](https://github.com/acidrod/Stockfish.Uci/blob/main/SECURITY.md)
 
 > This documentation covers v0.1.1. Stockfish.Uci ships managed .NET code only. Your application is responsible for chess rules, board presentation and engine installation. This is an independent project and is not affiliated with or endorsed by the Stockfish project.
+
+## Author and Maintainer
+
+**Rodrigo Alarcón Santini** — Software Engineer | .NET Tech Lead
+
+Stockfish.Uci is an independent open-source project created and maintained by Rodrigo Alarcón Santini.
+
+[![GitHub](https://img.shields.io/badge/GitHub-acidrod-181717?logo=github&logoColor=white)](https://github.com/acidrod) [![LinkedIn](https://img.shields.io/badge/LinkedIn-Rodrigo%20Alarc%C3%B3n%20Santini-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rodrigoalarcon1/)
