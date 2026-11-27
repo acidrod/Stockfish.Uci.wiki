@@ -33,6 +33,6 @@ Install Stockfish separately, then follow the [Getting started](https://github.c
 
 [Roadmap](https://github.com/acidrod/Stockfish.Uci/wiki/Roadmap) · [Platform compatibility](https://github.com/acidrod/Stockfish.Uci/blob/main/docs/compatibility.md) · [Release history](https://github.com/acidrod/Stockfish.Uci/releases) · [Changelog](https://github.com/acidrod/Stockfish.Uci/blob/main/CHANGELOG.md)
 
-[Source code](https://github.com/acidrod/Stockfish.Uci) · [Contributing](https://github.com/acidrod/Stockfish.Uci/blob/main/CONTRIBUTING.md) · [Release procedure](https://github.com/acidrod/Stockfish.Uci/blob/main/docs/releasing.md) · [Issues](https://github.com/acidrod/Stockfish.Uci/issues) · [Security policy](https://github.com/acidrod/Stockfish.Uci/blob/main/SECURITY.md)
+[Source code](https://github.com/acidrod/Stockfish.Uci) · [Contributing](https://github.com/acidrod/Stockfish.Uci/blob/main/CONTRIBUTING.md) · [Issues](https://github.com/acidrod/Stockfish.Uci/issues) · [Security policy](https://github.com/acidrod/Stockfish.Uci/blob/main/SECURITY.md)
 
 > This documentation covers v0.1.1. Stockfish.Uci ships managed .NET code only. Your application is responsible for chess rules, board presentation and engine installation. This is an independent project and is not affiliated with or endorsed by the Stockfish project.
