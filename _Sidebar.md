@@ -15,6 +15,5 @@
 - [Roadmap](https://github.com/acidrod/Stockfish.Uci/wiki/Roadmap)
 - [Platform compatibility](https://github.com/acidrod/Stockfish.Uci/blob/main/docs/compatibility.md)
 - [Contributing](https://github.com/acidrod/Stockfish.Uci/blob/main/CONTRIBUTING.md)
-- [Release procedure](https://github.com/acidrod/Stockfish.Uci/blob/main/docs/releasing.md)
 - [Release history](https://github.com/acidrod/Stockfish.Uci/releases)
 - [NuGet](https://www.nuget.org/packages/Stockfish.Uci)
