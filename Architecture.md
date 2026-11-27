@@ -47,7 +47,7 @@ sequenceDiagram
     participant Lib as Stockfish.Uci
     participant SF as External Stockfish
     App->>Lib: StartAsync(options)
-    Lib->>SF: start process; uci
+    Lib->>SF: start process, then uci
     SF-->>Lib: id name, id author, option, uciok
     Lib->>SF: isready
     SF-->>Lib: readyok
