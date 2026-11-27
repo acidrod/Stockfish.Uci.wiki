@@ -15,9 +15,11 @@ Stockfish.Uci aims to provide a strongly typed, asynchronous and reliable .NET A
 | [0.1.0](https://github.com/acidrod/Stockfish.Uci/releases/tag/v0.1.0) | Initial release | External engine lifecycle; typed UCI API; bounded and streaming analysis; MultiPV; cancellation; cross-platform test and verified release workflows. |
 | [0.1.1](https://github.com/acidrod/Stockfish.Uci/releases/tag/v0.1.1) | Documentation and packaging | Package icon, compatibility policy, release-specific validation evidence and versioned NuGet release notes. No public API or engine behavior changes. |
 
-## 🔵 Next
+## 🟢 Completed
 
-- Maintain and extend the [documentation wiki](https://github.com/acidrod/Stockfish.Uci/wiki) as new capabilities are released. The initial architecture, API reference, usage guides and illustrated examples are available.
+- Published the [documentation wiki](https://github.com/acidrod/Stockfish.Uci/wiki), including architecture diagrams, API reference, usage guides and illustrated chess examples. Documentation maintenance continues alongside each release.
+
+## 🔵 Next
 - **0.2.0 — .NET compatibility:** validate consumption by applications targeting .NET 10 and .NET 11 while retaining a single `net10.0` library target.
 
 ## 🟡 Planned milestones
@@ -29,6 +31,7 @@ Stockfish.Uci aims to provide a strongly typed, asynchronous and reliable .NET A
 | 0.5.0 | Engine configuration and recovery | Provide safer configuration changes and controlled engine restart behavior. |
 | 0.6.0 | Engine pooling | Support reusable engine instances with explicit ownership, concurrency and resource management. |
 | 0.7.0 | Observability | Provide standard .NET diagnostics and metrics for analysis and engine operations. |
+| 0.8.0 | [PGN game import](https://github.com/acidrod/Stockfish.Uci/issues/18) | Load standard chess game files, preserve metadata and starting positions, convert SAN moves to typed UCI moves and analyze recorded positions. Builds on typed positions. |
 | 1.0.0 | Stable public API | Consolidate the public API, documentation, compatibility expectations and release validation before declaring a stable major version. |
 
 All listed milestones are planned, not claims about currently available functionality. Check the [released versions](https://github.com/acidrod/Stockfish.Uci/releases) and [compatibility policy](https://github.com/acidrod/Stockfish.Uci/blob/main/docs/compatibility.md) for verified capabilities.
